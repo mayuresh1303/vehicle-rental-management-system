@@ -2,24 +2,7 @@
 
 **DriveRent** is a Python Flask + SQLite web application for managing vehicles, customers, rental bookings, vehicle availability and reports.
 
-## Application output screenshots
 
-Run the app and capture each real browser page using **Windows + Shift + S**. Save images in `screenshots/` with these exact filenames:
-
-### Dashboard
-![Dashboard](screenshots/dashboard.png)
-
-### Vehicles
-![Vehicles](screenshots/vehicles.png)
-
-### Customers
-![Customers](screenshots/customers.png)
-
-### Rentals
-![Rentals](screenshots/rentals.png)
-
-### Reports
-![Reports](screenshots/reports.png)
 
 *The screenshot links are prepared; add your own captures of the running app to display them on GitHub.*
 
